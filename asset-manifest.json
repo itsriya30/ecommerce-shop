@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cra-shop/static/css/main.59d2df94.css",
+    "main.js": "/cra-shop/static/js/main.5e0bd292.js",
+    "static/js/453.63e0eee6.chunk.js": "/cra-shop/static/js/453.63e0eee6.chunk.js",
+    "index.html": "/cra-shop/index.html",
+    "main.59d2df94.css.map": "/cra-shop/static/css/main.59d2df94.css.map",
+    "main.5e0bd292.js.map": "/cra-shop/static/js/main.5e0bd292.js.map",
+    "453.63e0eee6.chunk.js.map": "/cra-shop/static/js/453.63e0eee6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59d2df94.css",
+    "static/js/main.5e0bd292.js"
+  ]
+}

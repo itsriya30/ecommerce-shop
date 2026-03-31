@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.59d2df94.css","mappings":"AAAA,iBACE,qBACF,CAEA,KAEE,eAAmB,CACnB,gDAAsD,CAFtD,QAGF","sources":["index.css"],"sourcesContent":["*, *::before, *::after {\n  box-sizing: border-box;\n}\n\nbody {\n  margin: 0;\n  background: #ffffff;\n  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;\n}\n"],"names":[],"sourceRoot":""}
